@@ -7,73 +7,73 @@
 ## Pages
 
 ### בית
-https://-1b55262c.zappy5.app
+https://example.com
 גלו את הסוד למראה חטוב ומעוצב יותר. החולצה המחטבת מעניקה לכם מראה מפוסל באופן מיידי, משדרגת כל הופעה ומגבירה את הביטחון האישי. הצטרפו למהפכת הסטיילינג החכם עכשיו!
 
 ### הטבות
-https://-1b55262c.zappy5.app/benefits
+https://example.com/benefits
 כל היתרונות שמחכים לכם בחולצה אחת: עיצוב גוף מחמיא, בדים נושמים, נוחות מושלמת ומראה צעיר ומעוצב. הגיע הזמן להרגיש נפלא בעור שלכם בכל יום מחדש.
 
 ### הסיפור שלנו
-https://-1b55262c.zappy5.app/story
+https://example.com/story
 הכירו את האנשים והחזון שמאחורי המותג. נולדנו מתוך אמונה שכל אחד ראוי להרגיש מדהים. קראו את הסיפור המלא על הדרך שלנו לשנות את חוויית הלבוש והביטחון האישי.
 
 ### שאלות נפוצות
-https://-1b55262c.zappy5.app/faq
+https://example.com/faq
 איך החולצה עובדת? איך מכבסים? כל מה שרציתם לדעת על החולצה המחטבת במקום אחד. קבלו תשובות מהירות וברורות שיעזרו לכם לבחור נכון ולהרגיש בטוחים יותר מתמיד.
 
 ### צור קשר
-https://-1b55262c.zappy5.app/contact
+https://example.com/contact
 יש שאלה? רעיון? רוצים לשתף חוויה? אנחנו כאן להקשיב ולעזור. צרו קשר עוד היום וקבלו מענה אישי ומהיר. כי הביטחון העצמי שלכם מתחיל בצעד קטן של שיחה איתנו.
 
 ### Products
-https://-1b55262c.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - החולצה המחטבת
 
 ### Cart
-https://-1b55262c.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://-1b55262c.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://-1b55262c.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://-1b55262c.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://-1b55262c.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://-1b55262c.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - החולצה המחטבת
 
 ### Category
-https://-1b55262c.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - החולצה המחטבת
 
 ### תודה שפנית אלינו
-https://-1b55262c.zappy5.app/thank-you
+https://example.com/thank-you
 החולצה המחטבת - תודה שפנית אלינו
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-1b55262c.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-1b55262c.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-1b55262c.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -104,8 +104,8 @@ Fashion & Activewear
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-1b55262c.zappy5.app/sitemap.xml
-- Robots: https://-1b55262c.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-1b55262c.zappy5.app/llms-full.txt
-- Products (JSON): https://-1b55262c.zappy5.app/products.json
-- Products (Google Merchant RSS): https://-1b55262c.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

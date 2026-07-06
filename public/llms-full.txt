@@ -2,13 +2,13 @@
 
 A fashion brand focused on slimming/shaping shirts designed to create a more sculpted and toned appearance. The brand likely targets individuals who want to look and feel their best through functional, body-shaping apparel.
 
-Source: https://-1b55262c.zappy5.app
+Source: https://example.com
 
 ---
 
 ## בואו לשפר ביטחון עצמי עם חולצה מחטבת — החולצה המחטבת
 
-URL: https://-1b55262c.zappy5.app
+URL: https://example.com
 Description: גלו את הסוד למראה חטוב ומעוצב יותר. החולצה המחטבת מעניקה לכם מראה מפוסל באופן מיידי, משדרגת כל הופעה ומגבירה את הביטחון האישי. הצטרפו למהפכת הסטיילינג החכם עכשיו!
 
 בואו לשפר ביטחון עצמי עם חולצה מחטבת — החולצה המחטבת
@@ -476,7 +476,7 @@ Description: גלו את הסוד למראה חטוב ומעוצב יותר. ה�
 
 ## שדרגו את ההופעה: גלו איך לשפר ביטחון עצמי — החולצה המחטבת
 
-URL: https://-1b55262c.zappy5.app/benefits
+URL: https://example.com/benefits
 Description: כל היתרונות שמחכים לכם בחולצה אחת: עיצוב גוף מחמיא, בדים נושמים, נוחות מושלמת ומראה צעיר ומעוצב. הגיע הזמן להרגיש נפלא בעור שלכם בכל יום מחדש.
 
 שדרגו את ההופעה: גלו איך לשפר ביטחון עצמי — החולצה המחטבת
@@ -926,7 +926,7 @@ Description: כל היתרונות שמחכים לכם בחולצה אחת: עי
 
 ## המסע לביטחון עצמי מתחיל פה — החולצה המחטבת
 
-URL: https://-1b55262c.zappy5.app/story
+URL: https://example.com/story
 Description: הכירו את האנשים והחזון שמאחורי המותג. נולדנו מתוך אמונה שכל אחד ראוי להרגיש מדהים. קראו את הסיפור המלא על הדרך שלנו לשנות את חוויית הלבוש והביטחון האישי.
 
 המסע לביטחון עצמי מתחיל פה — החולצה המחטבת
@@ -1348,7 +1348,7 @@ Description: הכירו את האנשים והחזון שמאחורי המותג
 
 ## כל התשובות שיעלו לכם את הביטחון — החולצה המחטבת
 
-URL: https://-1b55262c.zappy5.app/faq
+URL: https://example.com/faq
 Description: איך החולצה עובדת? איך מכבסים? כל מה שרציתם לדעת על החולצה המחטבת במקום אחד. קבלו תשובות מהירות וברורות שיעזרו לכם לבחור נכון ולהרגיש בטוחים יותר מתמיד.
 
 כל התשובות שיעלו לכם את הביטחון — החולצה המחטבת
@@ -1746,7 +1746,7 @@ Description: איך החולצה עובדת? איך מכבסים? כל מה שר
 
 ## דברו איתנו, בואו לשפר ביטחון עצמי — החולצה המחטבת
 
-URL: https://-1b55262c.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש שאלה? רעיון? רוצים לשתף חוויה? אנחנו כאן להקשיב ולעזור. צרו קשר עוד היום וקבלו מענה אישי ומהיר. כי הביטחון העצמי שלכם מתחיל בצעד קטן של שיחה איתנו.
 
 דברו איתנו, בואו לשפר ביטחון עצמי — החולצה המחטבת
@@ -2135,7 +2135,7 @@ Description: יש שאלה? רעיון? רוצים לשתף חוויה? אנחנ
 
 ## מוצרים
 
-URL: https://-1b55262c.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - החולצה המחטבת
 
 מוצרים - החולצה המחטבת
@@ -2398,7 +2398,7 @@ Description: המוצרים שלנו - החולצה המחטבת
 
 ## עגלת קניות
 
-URL: https://-1b55262c.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - החולצה המחטבת
@@ -2637,7 +2637,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-1b55262c.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - החולצה המחטבת
@@ -3062,7 +3062,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-1b55262c.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - החולצה המחטבת
@@ -3308,7 +3308,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-1b55262c.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - החולצה המחטבת
@@ -3709,7 +3709,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-1b55262c.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - החולצה המחטבת
@@ -3972,7 +3972,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-1b55262c.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - החולצה המחטבת
@@ -4264,7 +4264,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-1b55262c.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - החולצה המחטבת
 
 פרטי המוצר - החולצה המחטבת
@@ -4505,7 +4505,7 @@ Description: פרטי המוצר - החולצה המחטבת
 
 ## מוצרים
 
-URL: https://-1b55262c.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - החולצה המחטבת
 
 מוצרים - החולצה המחטבת
@@ -4770,7 +4770,7 @@ Description: מוצרים - החולצה המחטבת
 
 ## מדיניות פרטיות
 
-URL: https://-1b55262c.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5053,7 +5053,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-1b55262c.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5345,7 +5345,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-1b55262c.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5656,7 +5656,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפנית אלינו
 
-URL: https://-1b55262c.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: החולצה המחטבת - תודה שפנית אלינו
 
 תודה שפנית אלינו

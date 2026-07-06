@@ -1,0 +1,111 @@
+# החולצה המחטבת — Generative Engine Optimization Map
+
+> A fashion brand focused on slimming/shaping shirts designed to create a more sculpted and toned appearance. The brand likely targets individuals who want to look and feel their best through functional, body-shaping apparel.
+
+---
+
+## Pages
+
+### בית
+https://-1b55262c.zappy5.app
+גלו את הסוד למראה חטוב ומעוצב יותר. החולצה המחטבת מעניקה לכם מראה מפוסל באופן מיידי, משדרגת כל הופעה ומגבירה את הביטחון האישי. הצטרפו למהפכת הסטיילינג החכם עכשיו!
+
+### הטבות
+https://-1b55262c.zappy5.app/benefits
+כל היתרונות שמחכים לכם בחולצה אחת: עיצוב גוף מחמיא, בדים נושמים, נוחות מושלמת ומראה צעיר ומעוצב. הגיע הזמן להרגיש נפלא בעור שלכם בכל יום מחדש.
+
+### הסיפור שלנו
+https://-1b55262c.zappy5.app/story
+הכירו את האנשים והחזון שמאחורי המותג. נולדנו מתוך אמונה שכל אחד ראוי להרגיש מדהים. קראו את הסיפור המלא על הדרך שלנו לשנות את חוויית הלבוש והביטחון האישי.
+
+### שאלות נפוצות
+https://-1b55262c.zappy5.app/faq
+איך החולצה עובדת? איך מכבסים? כל מה שרציתם לדעת על החולצה המחטבת במקום אחד. קבלו תשובות מהירות וברורות שיעזרו לכם לבחור נכון ולהרגיש בטוחים יותר מתמיד.
+
+### צור קשר
+https://-1b55262c.zappy5.app/contact
+יש שאלה? רעיון? רוצים לשתף חוויה? אנחנו כאן להקשיב ולעזור. צרו קשר עוד היום וקבלו מענה אישי ומהיר. כי הביטחון העצמי שלכם מתחיל בצעד קטן של שיחה איתנו.
+
+### Products
+https://-1b55262c.zappy5.app/products
+המוצרים שלנו - החולצה המחטבת
+
+### Cart
+https://-1b55262c.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-1b55262c.zappy5.app/checkout
+תשלום
+
+### Login
+https://-1b55262c.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-1b55262c.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-1b55262c.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-1b55262c.zappy5.app/product/:slug
+פרטי המוצר - החולצה המחטבת
+
+### Category
+https://-1b55262c.zappy5.app/category/:slug
+מוצרים - החולצה המחטבת
+
+### תודה שפנית אלינו
+https://-1b55262c.zappy5.app/thank-you
+החולצה המחטבת - תודה שפנית אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://-1b55262c.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-1b55262c.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-1b55262c.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About החולצה המחטבת
+A fashion brand focused on slimming/shaping shirts designed to create a more sculpted and toned appearance. The brand likely targets individuals who want to look and feel their best through functional, body-shaping apparel.
+
+## Services/Products
+- חולצות חיטוב
+
+## Target Audience
+- חובבי כושר
+- אימהות לאחר לידה
+- אנשים שרוצים להראות יותר רזים וחטובים
+
+## Industry
+Fashion & Activewear
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-1b55262c.zappy5.app/sitemap.xml
+- Robots: https://-1b55262c.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-1b55262c.zappy5.app/llms-full.txt
+- Products (JSON): https://-1b55262c.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-1b55262c.zappy5.app/product-feed.xml
